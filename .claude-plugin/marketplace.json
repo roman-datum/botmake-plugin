@@ -1,0 +1,12 @@
+{
+  "name": "botmake",
+  "description": "Плагин BotMake Direct для Claude",
+  "owner": { "name": "BotMake" },
+  "plugins": [
+    {
+      "name": "instabot",
+      "source": "./plugins/instabot",
+      "description": "BotMake Direct: автоматизации, рассылки и диалоги Instagram и Telegram через Claude. Вход через аккаунт BotMake, без API-ключей."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "instabot": {
+      "type": "http",
+      "url": "https://instabot-api.vibe-coding.su/mcp"
+    }
+  }
+}
