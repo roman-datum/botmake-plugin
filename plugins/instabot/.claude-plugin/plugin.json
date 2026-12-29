@@ -1,6 +1,6 @@
 {
   "name": "instabot",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "author": { "name": "BotMake" },
   "description": "BotMake Direct: автоматизации, рассылки и диалоги Instagram/Telegram через MCP. Вход через аккаунт BotMake, без API-ключей. Скилл segments: карта меток, статусы оплаты, сегменты и рассылки. Скилл reel-share: воронка по пересланному рилсу и проверка подписки."
 }
