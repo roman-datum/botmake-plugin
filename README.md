@@ -8,13 +8,13 @@
 
 1. Откройте Customize → Plugins.
 2. Нажмите Add → Add marketplace → Add from a repository.
-3. Введите `roman-datum/botmake-plugin`.
+3. Введите `roman-datum/instabot-plugin`.
 4. На вкладке Discover найдите `instabot` и нажмите Add.
 
 **Claude Code**
 
 ```
-/plugin marketplace add roman-datum/botmake-plugin
+/plugin marketplace add roman-datum/instabot-plugin
 ```
 
 ```
