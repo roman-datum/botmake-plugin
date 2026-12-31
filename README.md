@@ -18,7 +18,7 @@
 ```
 
 ```
-/plugin install instabot@botmake
+/plugin install instabot@instabot
 ```
 
 Затем откройте `/mcp` → `instabot` → Authenticate.
@@ -27,7 +27,7 @@
 
 ## Обновление
 
-В Claude Code: `/plugin` → Marketplaces → `botmake` → Update marketplace. Там же включается автообновление.
+В Claude Code: `/plugin` → Marketplaces → `instabot` → Update marketplace. Там же включается автообновление.
 
 ## Что внутри
 

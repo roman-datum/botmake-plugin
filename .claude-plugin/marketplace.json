@@ -1,5 +1,5 @@
 {
-  "name": "botmake",
+  "name": "instabot",
   "description": "Плагин BotMake Direct для Claude",
   "owner": { "name": "BotMake" },
   "plugins": [
