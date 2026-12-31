@@ -64,7 +64,7 @@ export function check(files) {
   const market = json(".claude-plugin/marketplace.json");
   if (market) {
     const [entry, ...rest] = market.plugins ?? [];
-    if (!onlyKeys(market, ["name", "description", "owner", "plugins"]) || market.name !== "botmake" || rest.length || !entry
+    if (!onlyKeys(market, ["name", "description", "owner", "plugins"]) || market.name !== "instabot" || rest.length || !entry
       || !onlyKeys(entry, ["name", "source", "description"]) || entry.name !== "instabot" || entry.source !== "./plugins/instabot") {
       fail(".claude-plugin/marketplace.json", "разрешён только плагин instabot из этого репозитория");
     }
